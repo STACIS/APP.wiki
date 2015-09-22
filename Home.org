@@ -1,4 +1,4 @@
-> <pre><code></code></pre>Welcome to the APP wiki!=<!DOCTYPE html>
+
 <html lang="en-us">
   <head>
     <meta charset="UTF-8">
